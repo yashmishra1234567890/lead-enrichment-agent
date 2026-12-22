@@ -6,14 +6,14 @@ A Python-based multi-step agent pipeline that accepts target company domains, cr
 
 ```mermaid
 flowchart LR
-    A[Input Domains CLI] --> B[crawl_node<br/>Playwright + httpx fallback]
-    B --> C[Signal Extraction & Cleaning<br/>Save emails/LinkedIn before stripping nav/footer]
-    C --> D[extract_node<br/>Gemini Structured Output - Pydantic v2]
-    D --> E{Missing leadership<br/>or LinkedIn URLs?}
-    E -- Yes --> F[search_node<br/>DuckDuckGo site:[linkedin.com/in](https://linkedin.com/in)]
-    E -- No --> G[verify_node<br/>Grounding check + confidence score]
+    A["Input Domains CLI"] --> B["crawl_node<br/>Playwright + httpx fallback"]
+    B --> C["Signal Extraction & Cleaning<br/>Save emails/LinkedIn before stripping nav/footer"]
+    C --> D["extract_node<br/>Gemini Structured Output - Pydantic v2"]
+    D --> E{"Missing leadership<br/>or LinkedIn URLs?"}
+    E -->|Yes| F["search_node<br/>DuckDuckGo site:[linkedin.com/in](https://linkedin.com/in)"]
+    E -->|No| G["verify_node<br/>Grounding check + confidence score"]
     F --> G
-    G --> H[output.json + runs.jsonl]
+    G --> H["output.json + runs.jsonl"]
 ```
 
 ## Key Features
@@ -31,18 +31,18 @@ flowchart LR
 ```text
 lead-enrichment-agent/
 ├── src/
-│   ├── config.py      # Env config, crawl limits, pricing map
-│   ├── models.py      # Pydantic v2 schemas (LLMEnrichment, Leader, DomainResult)
-│   ├── browser.py     # Async Playwright + bot-check + httpx fallback
-│   ├── cleaner.py     # Signal extraction, subpage scoring, HTML -> Markdown
-│   ├── search.py      # DuckDuckGo founder LinkedIn lookup (ddgs)
-│   ├── extractor.py   # Gemini structured output wrapper with retries
-│   ├── verifier.py    # Grounding filter + deterministic confidence scoring
-│   └── graph.py       # LangGraph StateGraph & conditional routing
-├── main.py            # CLI entrypoint
-├── output.json        # Sample output for postman.com, supabase.com, vapi.ai
-├── test_resilience.json # Mixed valid + invalid domain resilience run
-├── runs.jsonl         # Append-only execution & cost trace
+│   ├── config.py            # Env config, crawl limits, pricing map
+│   ├── models.py            # Pydantic v2 schemas (LLMEnrichment, Leader, DomainResult)
+│   ├── browser.py           # Async Playwright + bot-check + httpx fallback
+│   ├── cleaner.py           # Signal extraction, subpage scoring, HTML -> Markdown
+│   ├── search.py            # DuckDuckGo founder LinkedIn lookup (ddgs)
+│   ├── extractor.py         # Gemini structured output wrapper with retries
+│   ├── verifier.py          # Grounding filter + deterministic confidence scoring
+│   └── graph.py             # LangGraph StateGraph & conditional routing
+├── main.py                  # CLI entrypoint
+├── output.json              # Sample output for postman.com, supabase.com, vapi.ai
+├── test_resilience.json     # Mixed valid + invalid domain resilience run
+├── runs.jsonl               # Append-only execution & cost trace
 ├── requirements.txt
 └── .env.example
 ```
@@ -50,6 +50,7 @@ lead-enrichment-agent/
 ## Setup & Usage
 
 1. **Create and activate a virtual environment**
+
    ```bash
    python -m venv .venv
    # Windows (PowerShell)
@@ -59,15 +60,18 @@ lead-enrichment-agent/
    ```
 
 2. **Install dependencies and Playwright browser**
+
    ```bash
    pip install -r requirements.txt
    playwright install chromium
    ```
 
 3. **Configure environment variables**
+
    ```bash
    cp .env.example .env
    ```
+
    Set `GEMINI_API_KEY` in `.env` (from Google AI Studio). Key optional settings:
    - `GEMINI_MODEL` (default: `gemini-3.5-flash-lite`)
    - `FREE_TIER` (`true` sets `actual_cost_usd` to `0.0` while still computing paid-tier equivalent cost)
@@ -77,6 +81,7 @@ lead-enrichment-agent/
    - `DOMAIN_DELAY_SEC` (default: `4.0`)
 
 4. **Run the pipeline**
+
    ```bash
    # Target 3 domains
    python main.py --domains postman.com supabase.com vapi.ai --out output.json

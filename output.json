@@ -1,0 +1,188 @@
+[
+  {
+    "domain": "postman.com",
+    "company_name": "Postman",
+    "status": "success",
+    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration for building and using APIs. It provides tools for API discovery, testing, mocking, monitoring, and AI agent integration.",
+    "target_audience_icp": "Developers, engineering teams, and enterprises building connected software via APIs.",
+    "contact_emails": [
+      "accommodations@postman.com",
+      "help@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ],
+    "linkedin_company_url": "https://www.linkedin.com/company/postman-platform",
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO/Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "source": "website",
+        "source_url": "https://www.postman.com/company/press-media/"
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "CTO/Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "source": "website",
+        "source_url": "https://www.postman.com/company/press-media/"
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Product Architect/Co-Founder",
+        "linkedin_url": null,
+        "source": "website",
+        "source_url": "https://www.postman.com/company/press-media/"
+      }
+    ],
+    "confidence_score": 1.0,
+    "confidence_breakdown": {
+      "overview_and_icp": 0.25,
+      "contact_emails": 0.2,
+      "leadership_found": 0.25,
+      "linkedin_verified": 0.15,
+      "crawl_coverage": 0.15,
+      "failure_penalty": -0.0
+    },
+    "pages_fetched": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/company/careers/",
+      "https://www.postman.com/company/contact-us/"
+    ],
+    "pages_failed": [],
+    "errors": [],
+    "usage": {
+      "prompt_tokens": 6310,
+      "output_tokens": 380,
+      "thinking_tokens": 0,
+      "total_tokens": 6690,
+      "estimated_paid_tier_cost_usd": 0.002843,
+      "actual_cost_usd": 0.0
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "company_name": "Supabase",
+    "status": "success",
+    "company_overview": "Supabase is an open-source Postgres development platform that provides a full Postgres database along with built-in authentication, data APIs, edge functions, realtime data, storage, and vector embeddings. It allows developers to quickly build applications and scale them to millions of users.",
+    "target_audience_icp": "Developers, software engineers, and fast-growing companies ranging from passion projects to large-scale enterprise applications looking for a scalable Postgres-backed platform.",
+    "contact_emails": [
+      "abuse@supabase.com",
+      "help-events@supabase.com",
+      "legal@supabase.com",
+      "privacy@supabase.com",
+      "security@supabase.com"
+    ],
+    "linkedin_company_url": null,
+    "leadership": [
+      {
+        "name": "Tracy Lane",
+        "role": "General Counsel",
+        "linkedin_url": null,
+        "source": "website",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "name": "Sugu Sougoumarane",
+        "role": "Head of Multigres",
+        "linkedin_url": "https://www.linkedin.com/in/sougou",
+        "source": "web_search",
+        "source_url": "https://www.linkedin.com/in/sougou"
+      },
+      {
+        "name": "Paul Copplestone",
+        "role": "CEO",
+        "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
+        "source": "web_search",
+        "source_url": "https://www.linkedin.com/in/paulcopplestone"
+      },
+      {
+        "name": "Rory Wilding",
+        "role": "CCO / COO",
+        "linkedin_url": "https://sg.linkedin.com/in/rory-wilding-00297a45",
+        "source": "web_search",
+        "source_url": "https://sg.linkedin.com/in/rory-wilding-00297a45"
+      }
+    ],
+    "confidence_score": 1.0,
+    "confidence_breakdown": {
+      "overview_and_icp": 0.25,
+      "contact_emails": 0.2,
+      "leadership_found": 0.25,
+      "linkedin_verified": 0.15,
+      "crawl_coverage": 0.15,
+      "failure_penalty": -0.0
+    },
+    "pages_fetched": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing",
+      "https://supabase.com/customers"
+    ],
+    "pages_failed": [],
+    "errors": [],
+    "usage": {
+      "prompt_tokens": 7803,
+      "output_tokens": 498,
+      "thinking_tokens": 0,
+      "total_tokens": 8301,
+      "estimated_paid_tier_cost_usd": 0.003586,
+      "actual_cost_usd": 0.0
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "company_name": "Vapi",
+    "status": "success",
+    "company_overview": "Vapi provides a platform for builders and enterprises to build, deploy, and scale advanced voice AI agents. The platform handles orchestration, real-time monitoring, and infrastructure for voice-enabled applications.",
+    "target_audience_icp": "Developers, engineering teams, and enterprises seeking to build, deploy, and scale voice AI agents for customer support, appointment scheduling, and lead qualification.",
+    "contact_emails": [],
+    "linkedin_company_url": "https://www.linkedin.com/company/vapi-ai",
+    "leadership": [
+      {
+        "name": "Jordan D.",
+        "role": "Founder, CEO",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+        "source": "web_search",
+        "source_url": "https://www.linkedin.com/in/jordandearsley"
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/nikhilro",
+        "source": "web_search",
+        "source_url": "https://www.linkedin.com/in/nikhilro"
+      }
+    ],
+    "confidence_score": 0.8,
+    "confidence_breakdown": {
+      "overview_and_icp": 0.25,
+      "contact_emails": 0.0,
+      "leadership_found": 0.25,
+      "linkedin_verified": 0.15,
+      "crawl_coverage": 0.15,
+      "failure_penalty": -0.0
+    },
+    "pages_fetched": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/careers"
+    ],
+    "pages_failed": [],
+    "errors": [],
+    "usage": {
+      "prompt_tokens": 6669,
+      "output_tokens": 281,
+      "thinking_tokens": 0,
+      "total_tokens": 6950,
+      "estimated_paid_tier_cost_usd": 0.002703,
+      "actual_cost_usd": 0.0
+    }
+  }
+]
